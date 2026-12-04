@@ -1,0 +1,6593 @@
+ @import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Basic&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Alexandria", sans-serif;
+}
+
+.Kl-head{
+    width: 100%;
+    background:url(BACK-HOME.png) center center/cover no-repeat;
+   
+
+
+}   
+
+header {
+    width: 100%;
+    height: 90px;
+    background: #11110F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    border-bottom: 1px solid rgba(198, 166, 107, 0.25);
+    position: fixed;
+    z-index: 1000;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+header img {
+    width: 200px;
+    object-fit: contain;
+}
+
+/* Navigation */
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+header nav a {
+    position: relative;
+    color: #E8E2D5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: 0.35s ease;
+    padding: 10px 0;
+}
+
+/* Golden Underline */
+header nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #C6A66B,
+        transparent
+    );
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+header nav a:hover {
+    color: #C6A66B;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+/* Contact */
+header nav a:last-child {
+    border: 1px solid rgba(198, 166, 107, 0.6);
+    padding: 11px 22px;
+    border-radius: 3px;
+    color: #C6A66B;
+}
+
+header nav a:last-child::after {
+    display: none;
+}
+
+header nav a:last-child:hover {
+    background: #C6A66B;
+    color: #11110F;
+    box-shadow: 0 0 18px rgba(198, 166, 107, 0.2);
+}
+
+
+/* =================================
+   CONT-HEAD DESIGN
+================================= */
+
+.CONT-HEAD {
+    width: 45%;
+    padding-top: 200px;
+    padding-left: 50px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+
+    background:url(Men-Watches/) center center/cover no-repeat;
+
+}
+
+/* MAIN TITLE */
+
+.CONT-HEAD h1 {
+    color: #F5F0E8;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.15;
+}
+
+/* GOLD WORD */
+
+.CONT-HEAD h1 span {
+    color: #D6A64E;
+    text-shadow: 0 0 12px rgba(214, 166, 78, 0.4);
+    position: relative;
+}
+
+/* GOLD UNDERLINE */
+
+.CONT-HEAD h1 span::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #B78332,
+        #FFE1A0,
+        #B78332,
+        transparent
+    );
+    bottom: -7px;
+    left: 0;
+}
+
+/* DESCRIPTION */
+
+.CONT-HEAD p {
+    color: #E5D9C7;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+    margin-bottom: 35px;
+}
+
+/* EXPLORE BUTTON */
+.CONT-HEAD a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 13px 28px;
+
+    margin-bottom: 185px;
+
+    color: #120C05;
+    background: linear-gradient(
+        110deg,
+        #B78332,
+        #F2D18B,
+        #A8792D
+    );
+
+    border: 1px solid #D6A64E;
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: all 0.4s ease;
+}
+
+/* ARROW */
+.CONT-HEAD a .arrow {
+    font-size: 20px;
+    transition: transform 0.4s ease;
+}
+
+/* HOVER */
+.CONT-HEAD a:hover {
+    color: #FFFFFF;
+    background: transparent;
+
+    border: 1px solid #D6A64E;
+
+    transform: scale(1.05);
+
+    box-shadow: 0 0 15px rgba(214, 166, 78, 0.2);
+   
+}
+
+/* ARROW HOVER */
+.CONT-HEAD a:hover .arrow {
+    transform: translateX(-5px);
+}
+
+
+
+/* HEADER */
+header {
+    animation: headerReveal 1.2s ease both;
+}
+
+/* LOGO */
+header img {
+    animation: logoReveal 1.3s ease 0.3s both;
+}
+
+/* NAV LINKS */
+header nav a {
+    animation: navReveal 0.8s ease both;
+}
+
+header nav a:nth-child(1) { animation-delay: 0.4s; }
+header nav a:nth-child(2) { animation-delay: 0.5s; }
+header nav a:nth-child(3) { animation-delay: 0.6s; }
+header nav a:nth-child(4) { animation-delay: 0.7s; }
+header nav a:nth-child(5) { animation-delay: 0.8s; }
+header nav a:nth-child(6) { animation-delay: 0.9s; }
+header nav a:nth-child(7) { animation-delay: 1s; }
+
+/* HERO TITLE */
+.CONT-HEAD h1 {
+    animation: titleReveal 1.3s ease 0.5s both;
+}
+
+/* GOLD WORD */
+.CONT-HEAD h1 span {
+    animation: goldGlow 2.5s ease-in-out infinite alternate;
+}
+
+/* DESCRIPTION */
+.CONT-HEAD p {
+    animation: descriptionReveal 1.2s ease 0.9s both;
+}
+
+/* EXPLORE BUTTON */
+.CONT-HEAD > a {
+    animation: buttonReveal 1.2s ease 1.2s both;
+}
+
+
+
+/* HEADER REVEAL */
+@keyframes headerReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LOGO REVEAL */
+@keyframes logoReveal {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* NAV REVEAL */
+@keyframes navReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITLE REVEAL */
+@keyframes titleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+        filter: blur(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* GOLD GLOW */
+@keyframes goldGlow {
+    from {
+        text-shadow: 0 0 5px rgba(214,166,78,0.2);
+    }
+    to {
+        text-shadow:
+            0 0 12px rgba(214,166,78,0.7),
+            0 0 25px rgba(214,166,78,0.4);
+    }
+}
+
+/* DESCRIPTION REVEAL */
+@keyframes descriptionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* BUTTON REVEAL */
+@keyframes buttonReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* =========================================
+   ROYAL TIME - MOVING GOLDEN FRAME
+========================================= */
+
+header {
+    position: fixed;
+    isolation: isolate;
+}
+
+/* GOLDEN FRAME */
+
+.royal-border {
+
+    position: absolute;
+    inset: 0;
+
+    border-radius: 0;
+
+    padding: 2px;
+
+    pointer-events: none;
+
+    z-index: 10;
+
+    background: conic-gradient(
+        from var(--royal-angle),
+        transparent 0deg,
+        transparent 270deg,
+        #795015 290deg,
+        #D6A64E 310deg,
+        #FFF0B8 325deg,
+        #D6A64E 340deg,
+        #795015 350deg,
+        transparent 360deg
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    animation: royalFrameMove 5s linear infinite;
+}
+
+
+/* ANIMATION */
+
+@property --royal-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes royalFrameMove {
+
+    to {
+        --royal-angle: 360deg;
+    }
+
+}
+
+
+
+
+
+
+/* =================================
+   بداية سكشن 1
+================================= */
+.sec1{
+    width: 100%;
+    background:url(back\ sec1.png) center center/cover no-repeat;
+    border-top: 3px solid rgba(206, 166, 64, 0.7);
+    box-shadow: 0 -3px 12px rgba(206, 166, 64, 0.25);
+
+}
+
+
+
+
+/* =================================
+   عنوان سكشن OUR COLLECTIONS
+================================= */
+
+.sec1-heading {
+    text-align: center;
+    padding: 75px 20px 55px;
+    position: relative;
+}
+
+/* التاج */
+
+.heading-crown {
+    font-size: 55px;
+    line-height: 1;
+    margin-bottom: 12px;
+
+    background: linear-gradient(
+        180deg,
+        #FFF0C5,
+        #D6A64B,
+        #8C5B1C
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 0 12px rgba(218, 169, 75, 0.5));
+}
+
+/* العنوان الرئيسي */
+
+.sec1-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: 500;
+    letter-spacing: 5px;
+    margin: 0;
+
+    background: linear-gradient(
+        180deg,
+        #FFF5D8 5%,
+        #E9C77D 40%,
+        #B78332 75%,
+        #F5D99B 100%
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    text-shadow: 0 0 25px rgba(183, 131, 50, 0.15);
+}
+
+/* الوصف */
+
+.sec1-heading p {
+    color: #D8CBB3;
+    font-size: 17px;
+    letter-spacing: 4px;
+    margin: 12px 0 22px;
+    font-family: Georgia, serif;
+}
+
+/* الزخرفة الذهبية */
+
+.heading-decoration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+/* الخطوط */
+
+.decoration-line {
+    height: 1px;
+    flex: 1;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #B78332,
+        #F2D18B
+    );
+}
+
+.decoration-line:last-child {
+    background: linear-gradient(
+        90deg,
+        #F2D18B,
+        #B78332,
+        transparent
+    );
+}
+
+/* الماسة */
+
+.decoration-diamond {
+    color: #E8BD68;
+    font-size: 35px;
+    line-height: 1;
+
+    text-shadow:
+        0 0 10px rgba(242, 209, 139, 0.7),
+        0 0 25px rgba(183, 131, 50, 0.4);
+
+        
+}
+
+
+
+/* =================================
+   كروت مجموعات الساعات
+================================= */
+
+.collections-cards {
+    width: 94%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 15px 0 80px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* =================================
+   الكارت الأساسي
+================================= */
+
+.collection-card {
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    border: 2px solid #B78332;
+    border-radius: 30px;
+
+    box-shadow:
+        0 0 12px rgba(183, 131, 50, 0.35),
+        inset 0 0 15px rgba(183, 131, 50, 0.15);
+
+    transition: 0.5s ease;
+}
+
+/* =================================
+   خلفية كارت الرجال
+================================= */
+
+.men-card {
+    background:
+        linear-gradient(
+            90deg,
+            transparent 25%,
+            rgba(0, 0, 0, 0.25) 45%,
+            rgba(0, 0, 0, 0.92) 100%
+        ),
+        url("mens.png") center center / cover no-repeat;
+}
+
+/* =================================
+   خلفية كارت النساء
+================================= */
+
+.women-card {
+    background:
+        linear-gradient(
+            90deg,
+            transparent 25%,
+            rgba(0, 0, 0, 0.25) 45%,
+            rgba(0, 0, 0, 0.92) 100%
+        ),
+        url("womens.png") center center / cover no-repeat;
+}
+
+/* =================================
+   محتويات الكارت
+================================= */
+
+.card-content {
+    width: 48%;
+    padding: 25px 15px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* التاج */
+
+.card-crown {
+    font-size: 48px;
+    color: #D6A64B;
+
+    text-shadow:
+        0 0 10px rgba(242, 209, 139, 0.7),
+        0 0 25px rgba(183, 131, 50, 0.5);
+
+    margin-bottom: 5px;
+}
+
+/* العنوان */
+
+.card-content h3 {
+    color: #F2D18B;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.card-content h4 {
+    color: #FFF1D1;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* الخط الزخرفي */
+
+.card-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto 12px;
+    width: 90%;
+    color: #D6A64B;
+}
+
+.card-divider::before,
+.card-divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D6A64B
+    );
+}
+
+.card-divider::after {
+    background: linear-gradient(
+        90deg,
+        #D6A64B,
+        transparent
+    );
+}
+
+.card-divider span {
+    padding: 0 10px;
+    font-size: 20px;
+}
+
+/* الوصف */
+
+.card-content p {
+    color: #E8D9C0;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0 0 25px;
+}
+
+/* =================================
+   الزر الذهبي
+================================= */
+
+.collection-btn {
+    min-width: 210px;
+    padding: 13px 20px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    text-decoration: none;
+    color: #FFF5DF;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+
+    border: 1px solid #F2D18B;
+    border-radius: 40px;
+
+    background: linear-gradient(
+        110deg,
+        #795415,
+        #D6A64B,
+        #F2D18B,
+        #795415
+    );
+
+    box-shadow:
+        0 0 12px rgba(214, 166, 75, 0.45),
+        inset 0 0 8px rgba(255, 255, 255, 0.2);
+
+    transition: 0.4s ease;
+}
+
+.collection-btn .arrow {
+    font-size: 21px;
+    transition: 0.4s ease;
+}
+
+/* تأثير الزر */
+
+.collection-btn:hover {
+    background: transparent;
+    color: #F2D18B;
+
+    box-shadow:
+        0 0 18px rgba(214, 166, 75, 0.35);
+}
+
+.collection-btn:hover .arrow {
+    transform: translateX(7px);
+}
+
+/* =================================
+   تأثير الكارت عند المرور
+================================= */
+
+.collection-card:hover {
+    border-color: #F2D18B;
+
+    box-shadow:
+        0 0 20px rgba(214, 166, 75, 0.5),
+        inset 0 0 20px rgba(214, 166, 75, 0.12);
+
+    transform: translateY(-5px);
+}
+
+
+/* =================================
+   ROYAL TIME - SCROLL ANIMATIONS
+================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes luxuryGlow {
+    from {
+        text-shadow: 0 0 5px rgba(214,166,78,0.2);
+    }
+
+    to {
+        text-shadow: 0 0 25px rgba(214,166,78,0.7);
+    }
+}
+
+/* العناصر قبل الظهور */
+
+.sec1-heading,
+.collection-card,
+.our-promise {
+    opacity: 0;
+}
+
+/* العنوان */
+
+.sec1-heading.show {
+    animation: fadeUp 1.2s ease forwards;
+}
+
+/* كروت المجموعات */
+
+.men-card.show {
+    animation: fadeRight 1.2s ease forwards;
+}
+
+.women-card.show {
+    animation: fadeLeft 1.2s ease forwards;
+}
+
+/* OUR PROMISE */
+
+.our-promise.show {
+    animation: fadeUp 1.2s ease forwards;
+}
+
+/* العنوان الذهبي */
+
+.CONT-HEAD h1 span {
+    animation: luxuryGlow 2s ease-in-out infinite alternate;
+}
+
+
+
+
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 900px) {
+
+    .collections-cards {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .collection-card {
+        min-height: 400px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .collections-cards {
+        width: 92%;
+        gap: 22px;
+    }
+
+    .collection-card {
+        min-height: 330px;
+        border-radius: 20px;
+    }
+
+    .card-content {
+        width: 55%;
+        padding: 15px 5px;
+    }
+
+    .card-crown {
+        font-size: 35px;
+    }
+
+    .card-content h3 {
+        font-size: 26px;
+    }
+
+    .card-content h4 {
+        font-size: 18px;
+    }
+
+    .card-content p {
+        font-size: 15px;
+    }
+
+    .collection-btn {
+        min-width: 150px;
+        padding: 11px 10px;
+        font-size: 12px;
+        gap: 8px;
+    }
+
+}
+
+
+/* =================================
+   OUR PROMISE SECTION
+================================= */
+
+.our-promise {
+    width: 95%;
+    max-width: 1350px;
+    margin: 1px auto 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 55px;
+    
+}
+
+/* الخطوط الجانبية */
+
+.promise-line {
+    flex: 1;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #A87932,
+        #FFE2A0
+    );
+
+    box-shadow: 0 0 8px rgba(255, 210, 120, 0.4);
+}
+
+.promise-line:last-child {
+    background: linear-gradient(
+        90deg,
+        #FFE2A0,
+        #A87932,
+        transparent
+    );
+}
+
+/* عناصر المميزات */
+
+.promise-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+
+    white-space: nowrap;
+}
+
+/* الأيقونات */
+
+.promise-icon {
+    color: #F6CF78;
+    font-size: 49px;
+
+    text-shadow:
+        0 0 7px rgba(255, 220, 145, 0.8),
+        0 0 17px rgba(218, 164, 70, 0.65),
+        0 0 30px rgba(218, 164, 70, 0.3);
+
+    transition: 0.4s ease;
+}
+
+/* النصوص */
+
+.promise-text {
+    color: #FFF0D0;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    letter-spacing: 1.5px;
+
+    text-shadow:
+        0 0 8px rgba(255, 220, 145, 0.35),
+        0 0 18px rgba(218, 164, 70, 0.2);
+
+    transition: 0.4s ease;
+}
+
+/* الفواصل الرأسية */
+
+.promise-separator {
+    width: 1px;
+    height: 55px;
+
+    background: linear-gradient(
+        180deg,
+        transparent,
+        #D6A64B,
+        #FFE4A6,
+        #D6A64B,
+        transparent
+    );
+
+    box-shadow: 0 0 9px rgba(242, 209, 139, 0.35);
+}
+
+/* تأثير المرور */
+
+.promise-item:hover .promise-icon {
+    color: #FFF5D8;
+    transform: scale(1.15);
+
+    text-shadow:
+        0 0 12px #FFE2A0,
+        0 0 25px #D6A64B,
+        0 0 40px rgba(214, 166, 75, 0.7);
+}
+
+.promise-item:hover .promise-text {
+    color: #FFE2A0;
+}
+
+/* =================================
+   الزخرفة السفلية
+================================= */
+
+.promise-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    width: 420px;
+    max-width: 80%;
+    margin: 0 auto;
+
+    padding-bottom: 35px;
+}
+
+.promise-bottom span {
+    flex: 1;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #B78332,
+        #FFE2A0
+    );
+
+    box-shadow: 0 0 8px rgba(242, 209, 139, 0.4);
+}
+
+.promise-bottom span:last-child {
+    background: linear-gradient(
+        90deg,
+        #FFE2A0,
+        #B78332,
+        transparent
+    );
+}
+
+.promise-bottom div {
+    color: #FFE2A0;
+    font-size: 43px;
+
+    text-shadow:
+        0 0 10px #E8BD68,
+        0 0 25px rgba(242, 209, 139, 0.7);
+}
+
+
+
+
+
+/* =========================================
+   ROYAL TIME
+   SECTION 2 - MEN & WOMEN
+========================================= */
+
+
+/* =========================================
+   01 - SECTION BACKGROUND
+   مسؤول عن خلفية السكشن والحد الذهبي العلوي
+========================================= */
+
+.sec2 {
+    width: 100%;
+
+    background: url("back sec2.png") center center / cover no-repeat;
+
+    border-top: 3px solid rgba(206, 166, 64, 0.7);
+
+    box-shadow: 0 -3px 12px rgba(206, 166, 64, 0.25);
+}
+
+
+/* =========================================
+   02 - MEN SECTION CONTAINER
+   الحاوية الرئيسية لقسم الرجال
+========================================= */
+
+.mec-se2 {
+    width: 100%;
+}
+
+
+/* =========================================
+   03 - MEN INTRO
+   مسؤول عن مقدمة مجموعة الرجال
+========================================= */
+
+.men-intro {
+    position: relative;
+
+    width: 100%;
+
+    text-align: center;
+
+    padding: 100px 20px 85px;
+
+    overflow: hidden;
+}
+
+
+/* العنوان الصغير */
+
+.men-subtitle {
+    display: block;
+
+    color: #B78332;
+
+    font-size: 13px;
+
+    letter-spacing: 6px;
+
+    margin-bottom: 22px;
+}
+
+
+/* العنوان الرئيسي */
+
+.men-intro h2 {
+    margin: 0;
+
+    color: #F2D18B;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(42px, 6vw, 78px);
+
+    line-height: 1.15;
+
+    letter-spacing: 3px;
+
+    text-shadow: 0 0 25px rgba(183, 131, 50, 0.2);
+}
+
+
+/* كلمة COLLECTION */
+
+.men-intro h2 span {
+    display: block;
+
+    background: linear-gradient(
+        100deg,
+        #795415,
+        #F2D18B,
+        #B78332,
+        #F2D18B
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+
+/* الفاصل الذهبي */
+
+.men-divider {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+
+    margin: 28px auto;
+}
+
+.men-divider span {
+    width: 85px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #CEA640
+    );
+}
+
+.men-divider span:last-child {
+    transform: rotate(180deg);
+}
+
+.men-divider i {
+    color: #CEA640;
+
+    font-size: 23px;
+
+    font-style: normal;
+}
+
+
+/* وصف المجموعة */
+
+.men-intro p {
+    max-width: 600px;
+
+    margin: auto;
+
+    color: #C5BBAA;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    letter-spacing: 1px;
+}
+
+
+/* التفاصيل السفلية */
+
+.men-intro-bottom {
+    display: flex;
+
+    justify-content: space-between;
+
+    max-width: 850px;
+
+    margin: 65px auto 0;
+
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(206, 166, 64, 0.3);
+
+    color: #A58A58;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+
+@keyframes menTitleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+.men-intro .men-subtitle,
+.men-intro h2,
+.men-intro .men-divider,
+.men-intro > p,
+.men-intro .men-intro-bottom {
+    opacity: 0;
+}
+
+.men-intro.men-active .men-subtitle {
+    animation: menTitleReveal 0.8s ease forwards;
+}
+
+.men-intro.men-active h2 {
+    animation: menTitleReveal 1s ease 0.15s forwards;
+}
+
+.men-intro.men-active .men-divider {
+    animation: menTitleReveal 0.8s ease 0.3s forwards;
+}
+
+.men-intro.men-active > p {
+    animation: menTitleReveal 0.9s ease 0.45s forwards;
+}
+
+.men-intro.men-active .men-intro-bottom {
+    animation: menTitleReveal 0.9s ease 0.6s forwards;
+}
+
+
+
+/* =========================================
+   04 - MEN WATCHES CONTAINER
+   الحاوية التي تضم الساعة الرئيسية والكروت
+========================================= */
+
+.men-watches {
+    width: 90%;
+
+    max-width: 1450px;
+
+    margin: 0 auto;
+
+    padding: 20px 0 100px;
+}
+
+
+/* =========================================
+   05 - FEATURED WATCH
+   مسؤول عن الساعة الرئيسية رقم 01
+========================================= */
+
+.featured-watch {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+
+    min-height: 520px;
+
+    overflow: hidden;
+
+    background: url("Men-Watches/1.jpg") center center / cover no-repeat;
+
+    border: 1px solid rgba(206, 166, 64, 0.45);
+
+    border-radius: 8px;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+}
+
+
+/* طبقة التعتيم فوق الصورة */
+
+.featured-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(5, 5, 5, 0.96) 0%,
+        rgba(5, 5, 5, 0.82) 38%,
+        rgba(5, 5, 5, 0.15) 100%
+    );
+}
+
+
+/* محتوى الساعة الرئيسية */
+
+.featured-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 55%;
+
+    padding: 60px;
+}
+
+
+
+
+/* =========================================
+   WOMEN WATCH - MOVING HANDS
+   العقارب المتحركة للساعة النسائية
+========================================= */
+
+.watch-hands {
+    position: absolute;
+
+    width: 40%;
+    aspect-ratio: 1 / 1;
+    
+    left: 83.4%;
+    top: 39.5%;
+
+
+    transform: translate(-50%, -50%);
+
+    z-index: 1;
+}
+
+/* العقارب المشتركة */
+
+.hour-hand,
+.minute-hand,
+.second-hand {
+    position: absolute;
+
+    left: 50%;
+    bottom: 50%;
+
+    transform: translateX(-50%);
+
+    transform-origin: bottom center;
+
+    border-radius: 10px;
+}
+
+/* عقرب الساعات */
+
+.hour-hand {
+    width: 6px;
+    height: 23%;
+
+   background: linear-gradient(
+    to right,
+    #80683F,
+    #C5A875,
+    #80683F
+    );
+}
+
+/* عقرب الدقائق */
+
+.minute-hand {
+    width: 4px;
+    height: 34%;
+
+  background: linear-gradient(
+    to right,
+    #8C744B,
+    #D0B98C,
+    #8C744B
+    );
+}
+
+/* عقرب الثواني */
+
+.second-hand {
+    width: 2px;
+    height: 41%;
+
+   background: #B49A69;
+}
+
+/* مركز العقارب */
+
+.watch-center {
+    position: absolute;
+
+    width: 13px;
+    height: 13px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: radial-gradient(
+        circle,
+        #FFE3A0,
+        #CEA640,
+        #8C6425
+    );
+
+    border-radius: 50%;
+
+    z-index: 5;
+}
+
+
+/* العلامة الصغيرة */
+
+.featured-label {
+    color: #CEA640;
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+}
+
+
+/* عنوان الساعة الرئيسية */
+
+.featured-content h3 {
+    margin: 25px 0;
+
+    color: #F2D18B;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(35px, 5vw, 65px);
+
+    line-height: 1.15;
+
+    letter-spacing: 2px;
+}
+
+.featured-content h3 span {
+    color: #FFFFFF;
+}
+
+
+/* وصف الساعة */
+
+.featured-content p {
+    max-width: 400px;
+
+    color: #C6BBA9;
+
+    font-size: 14px;
+
+    line-height: 2;
+}
+
+
+/* الخط الذهبي */
+
+.featured-line {
+    width: 100px;
+    height: 2px;
+
+    margin: 30px 0 20px;
+
+    background: #CEA640;
+
+    box-shadow: 0 0 12px rgba(206, 166, 64, 0.6);
+}
+
+
+/* رقم الساعة */
+
+.featured-number {
+    color: #D5B46B;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+}
+
+
+/* التاج */
+
+.featured-corner {
+    position: absolute;
+
+    top: 30px;
+    right: 35px;
+
+    color: #CEA640;
+
+    font-size: 38px;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================
+   06 - WATCHES HEADING
+   عنوان مجموعة الساعات
+========================================= */
+
+.watches-heading {
+    text-align: center;
+
+    padding: 100px 15px 55px;
+}
+
+.watches-heading > span {
+    color: #B78332;
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+}
+
+.watches-heading h3 {
+    margin: 18px 0;
+
+    color: #F2D18B;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(35px, 4vw, 48px);
+
+    letter-spacing: 4px;
+}
+
+.watches-heading p {
+    color: #AFA597;
+
+    font-size: 13px;
+
+    line-height: 2;
+}
+
+
+/* =========================================
+   07 - WATCH CONTROLS
+   لوحة التحكم: الفلاتر والبحث والترتيب
+========================================= */
+
+.watch-controls {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+}
+
+
+/* أزرار التصنيفات */
+
+.watch-filters {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.filter-btn {
+    padding: 11px 18px;
+
+    color: #C6BBA9;
+
+    background: rgba(15, 15, 15, 0.8);
+
+    border: 1px solid rgba(206, 166, 64, 0.25);
+
+    cursor: pointer;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    color: #F2D18B;
+
+    border-color: #CEA640;
+
+    background: rgba(206, 166, 64, 0.1);
+}
+
+.filter-btn span {
+    color: #CEA640;
+
+    margin-left: 4px;
+}
+
+
+/* البحث والترتيب */
+
+.watch-tools {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* صندوق البحث */
+
+.watch-search {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 12px 16px;
+
+    background: rgba(10, 10, 10, 0.85);
+
+    border: 1px solid rgba(206, 166, 64, 0.3);
+}
+
+.watch-search span {
+    color: #CEA640;
+
+    font-size: 20px;
+}
+
+.watch-search input {
+    width: 100%;
+
+    color: #F2D18B;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    font-size: 12px;
+}
+
+.watch-search input::placeholder {
+    color: #81796D;
+}
+
+
+/* قائمة الترتيب */
+
+#watch-sort {
+    padding: 12px 15px;
+
+    color: #D5B46B;
+
+    background: #111;
+
+    border: 1px solid rgba(206, 166, 64, 0.3);
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+#watch-sort option {
+    color: #F2D18B;
+
+    background: #111;
+}
+
+
+/* معلومات النتائج */
+
+.watch-results {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 15px 0;
+
+    border-top: 1px solid rgba(206, 166, 64, 0.2);
+    border-bottom: 1px solid rgba(206, 166, 64, 0.2);
+
+    color: #B78332;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   08 - WATCHES GRID
+   شبكة عرض الساعات التي ينشئها JavaScript
+========================================= */
+
+.watches-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* =========================================
+   09 - WATCH CARD
+   الشكل الخارجي لكل ساعة
+========================================= */
+
+.watch-card {
+    position: relative;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #1C1A17,
+        #090909
+    );
+
+    border: 1px solid rgba(206, 166, 64, 0.25);
+
+    border-radius: 5px;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.watch-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #CEA640;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.5),
+        0 0 18px rgba(206, 166, 64, 0.13);
+}
+
+
+/* =========================================
+   10 - WATCH IMAGE
+   صورة الساعة داخل الكارت
+========================================= */
+
+.watch-image {
+    position: relative;
+
+    width: 100%;
+
+    height: 280px;
+
+    background-position: center center;
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+}
+
+
+/* رقم الساعة */
+
+.watch-number {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    color: #D9B66B;
+
+    font-family: Georgia, serif;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+}
+
+
+/* زر المفضلة - إذا كان JavaScript ينشئه بهذا الكلاس */
+
+.favorite-btn {
+    position: absolute;
+
+    top: 12px;
+    right: 15px;
+
+    color: #CEA640;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    border: 1px solid rgba(206, 166, 64, 0.35);
+
+    border-radius: 50%;
+
+    width: 35px;
+    height: 35px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+.favorite-btn:hover,
+.favorite-btn.active {
+    color: #FFFFFF;
+
+    background: #8B2020;
+
+    border-color: #8B2020;
+}
+
+
+/* =========================================
+   11 - WATCH INFORMATION
+   اسم الساعة ووصفها والتفاصيل
+========================================= */
+
+.watch-info {
+    padding: 22px 18px;
+
+    border-top: 1px solid rgba(206, 166, 64, 0.2);
+}
+
+.watch-info > span {
+    color: #B78332;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+.watch-info h4 {
+    margin: 13px 0 8px;
+
+    color: #F2D18B;
+
+    font-family: Georgia, serif;
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+}
+
+.watch-info p {
+    margin-bottom: 20px;
+
+    color: #AFA79A;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+}
+
+
+/* الجزء السفلي من الكارت */
+
+.watch-bottom {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(206, 166, 64, 0.2);
+
+    color: #D5B46B;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   12 - WATCH DETAILS BUTTON
+   تنسيق زر التفاصيل إذا كان داخل الكارت
+========================================= */
+
+.watch-card [data-details] {
+    cursor: pointer;
+}
+
+
+/* =========================================
+   13 - LOAD MORE
+   زر عرض المزيد
+========================================= */
+
+.load-more-area {
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 45px;
+}
+
+.load-more-btn {
+    padding: 14px 35px;
+
+    color: #F2D18B;
+
+    background: transparent;
+
+    border: 1px solid rgba(206, 166, 64, 0.6);
+
+    cursor: pointer;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    transition: 0.3s ease;
+}
+
+.load-more-btn:hover {
+    color: #080808;
+
+    background: #CEA640;
+
+    box-shadow: 0 0 20px rgba(206, 166, 64, 0.3);
+}
+
+.load-more-btn span {
+    margin-left: 8px;
+}
+
+
+/* كلاس إخفاء العناصر */
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================
+   14 - WATCH MODAL
+   نافذة تفاصيل الساعة
+========================================= */
+
+.watch-modal {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.88);
+}
+
+
+/* عند إضافة active تظهر النافذة */
+
+.watch-modal.active {
+    display: flex;
+}
+
+
+.modal-content {
+    position: relative;
+
+    display: flex;
+
+    width: 100%;
+    max-width: 850px;
+
+    min-height: 400px;
+
+    overflow: hidden;
+
+    background: #111;
+
+    border: 1px solid rgba(206, 166, 64, 0.5);
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.7);
+}
+
+
+/* صورة الساعة داخل النافذة */
+
+.modal-image {
+    width: 50%;
+
+    min-height: 400px;
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+/* معلومات الساعة */
+
+.modal-info {
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+
+    width: 50%;
+
+    padding: 40px;
+}
+
+.modal-label {
+    color: #B78332;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+.modal-info h3 {
+    margin: 20px 0;
+
+    color: #F2D18B;
+
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+}
+
+.modal-info p {
+    color: #C5BBAA;
+
+    font-size: 13px;
+
+    line-height: 2;
+}
+
+.modal-model {
+    margin-top: 20px;
+
+    color: #CEA640;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+}
+
+
+/* زر إغلاق النافذة */
+
+.modal-close {
+    position: absolute;
+
+    top: 12px;
+    right: 15px;
+
+    z-index: 5;
+
+    width: 35px;
+    height: 35px;
+
+    color: #CEA640;
+
+    background: #111;
+
+    border: 1px solid rgba(206, 166, 64, 0.4);
+
+    cursor: pointer;
+
+    font-size: 24px;
+}
+
+
+/* =========================================
+   15 - EMPTY RESULTS
+   رسالة عند عدم وجود ساعات مطابقة للبحث
+========================================= */
+
+.no-watches {
+    grid-column: 1 / -1;
+
+    padding: 50px 15px;
+
+    color: #D5B46B;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   16 - TABLET RESPONSIVE
+   تنسيق الشاشات المتوسطة
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .watches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .featured-content {
+        width: 70%;
+
+        padding: 40px;
+    }
+
+}
+
+
+/* =========================================
+   17 - MOBILE RESPONSIVE
+   تنسيق الموبايل
+========================================= */
+
+@media (max-width: 600px) {
+
+    .men-intro {
+        padding: 75px 18px 60px;
+    }
+
+    .men-subtitle {
+        font-size: 10px;
+
+        letter-spacing: 4px;
+    }
+
+    .men-intro h2 {
+        font-size: 42px;
+    }
+
+    .men-intro p {
+        font-size: 12px;
+    }
+
+    .men-intro-bottom {
+        gap: 15px;
+
+        margin-top: 40px;
+
+        font-size: 8px;
+
+        letter-spacing: 1px;
+    }
+
+    .men-watches {
+        width: 92%;
+    }
+
+    .featured-watch {
+        min-height: 420px;
+
+        background-position: 60% center;
+    }
+
+    .featured-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(5, 5, 5, 0.94),
+            rgba(5, 5, 5, 0.55)
+        );
+    }
+
+    .featured-content {
+        width: 100%;
+
+        padding: 25px;
+    }
+
+    .featured-content h3 {
+        font-size: 36px;
+    }
+
+    .featured-content p {
+        font-size: 12px;
+    }
+
+    .featured-label {
+        font-size: 9px;
+
+        letter-spacing: 3px;
+    }
+
+    .featured-corner {
+        font-size: 28px;
+
+        right: 18px;
+    }
+
+    .watches-heading {
+        padding: 70px 10px 35px;
+    }
+
+    .watches-heading > span {
+        font-size: 9px;
+
+        letter-spacing: 3px;
+    }
+
+    .watch-tools {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .watch-search {
+        max-width: none;
+    }
+
+    #watch-sort {
+        width: 100%;
+    }
+
+    .watch-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 11px;
+
+        font-size: 9px;
+    }
+
+    .watches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .watch-image {
+        height: 190px;
+    }
+
+    .watch-info {
+        padding: 15px 10px;
+    }
+
+    .watch-info h4 {
+        font-size: 13px;
+    }
+
+    .watch-info p {
+        font-size: 10px;
+    }
+
+    .watch-bottom {
+        font-size: 8px;
+
+        letter-spacing: 1px;
+    }
+
+    .modal-content {
+        flex-direction: column;
+
+        max-width: 420px;
+
+        max-height: 90vh;
+
+        overflow-y: auto;
+    }
+
+    .modal-image {
+        width: 100%;
+
+        min-height: 260px;
+    }
+
+    .modal-info {
+        width: 100%;
+
+        padding: 25px;
+    }
+
+}
+
+
+/* =========================================
+   18 - VERY SMALL SCREENS
+   الشاشات الصغيرة جدًا
+========================================= */
+
+@media (max-width: 360px) {
+
+    .watches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .watch-image {
+        height: 280px;
+    }
+
+    .men-intro-bottom {
+        flex-direction: column;
+    }
+
+}
+
+
+
+
+
+
+/* ============================================================
+   ROYAL TIME - WOMEN COLLECTION CSS
+   تنسيق قسم ساعات النساء
+============================================================ */
+
+
+/* =========================================
+   01 - WOMEN SECTION
+========================================= */
+
+.women-sec2 {
+    position: relative;
+    width: 100%;
+    min-height: 280px;
+    display: block;
+    overflow: hidden;
+    background: #050505;
+    border-top: 1px solid rgba(206, 166, 64, 0.35);
+}
+
+/* الإضاءة الذهبية خلف العنوان */
+
+.women-sec2::before {
+    content: "";
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 450px;
+    height: 180px;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(198, 164, 92, 0.25),
+        transparent 70%
+    );
+
+    filter: blur(45px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 1.5s ease;
+}
+
+.women-sec2.active::before {
+    opacity: 1;
+}
+
+
+/* =========================================
+   02 - WOMEN INTRO
+========================================= */
+
+.women-intro {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    text-align: center;
+    padding: 100px 20px 85px;
+    overflow: hidden;
+}
+
+/* العنوان الرئيسي */
+
+.women-intro .women-title {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+
+    color: #F2D18B;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 78px);
+    line-height: 1.2;
+    letter-spacing: 3px;
+    text-align: center;
+    direction: ltr;
+    text-shadow: 0 0 25px rgba(183, 131, 50, 0.2);
+}
+
+/* كل كلمة في سطر */
+
+.women-title .women-first-word,
+.women-title .women-second-word {
+    display: block;
+}
+
+/* الحروف */
+
+.women-title .women-letter {
+    display: inline-block;
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(8px);
+}
+
+/* التدرج الذهبي لكلمة COLLECTION */
+
+.women-title .women-second-word .women-letter {
+    background: linear-gradient(
+        100deg,
+        #795415,
+        #F2D18B,
+        #B78332,
+        #F2D18B
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* تشغيل الأنيميشن */
+
+.women-sec2.active .women-letter {
+    animation: womenLetterReveal 0.5s ease forwards;
+    animation-delay: calc(var(--i) * 0.07s);
+}
+
+/* حركة ظهور الحروف */
+
+@keyframes womenLetterReveal {
+    from {
+        opacity: 0;
+        filter: blur(8px);
+        text-shadow: none;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        filter: blur(0);
+        text-shadow:
+            0 0 10px rgba(229, 199, 124, 0.5),
+            0 0 25px rgba(198, 164, 92, 0.5);
+        transform: translateY(0);
+    }
+}
+
+/* وصف المجموعة */
+
+.women-intro > p {
+    max-width: 600px;
+    margin: 20px auto 0;
+    color: #C5BBAA;
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+
+/* التفاصيل السفلية */
+
+.women-intro .men-intro-bottom {
+    max-width: 850px;
+    margin: 30px auto 0;
+}
+
+
+/* =========================================
+   03 - WOMEN WATCHES CONTAINER
+========================================= */
+
+.women-watches {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 20px 0 100px;
+}
+
+
+/* =========================================
+   04 - WOMEN FEATURED WATCH
+========================================= */
+
+.women-featured {
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-color: rgba(206, 166, 64, 0.5);
+}
+
+/* طبقة التعتيم */
+
+.women-featured .featured-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(5, 5, 5, 0.96) 0%,
+        rgba(5, 5, 5, 0.78) 40%,
+        rgba(5, 5, 5, 0.12) 100%
+    );
+}
+
+/* محتوى الساعة الرئيسية */
+
+.women-featured .featured-content {
+    width: 60%;
+}
+
+
+/* =========================================
+   05 - WOMEN WATCH CONTROLS
+========================================= */
+
+.women-watches .watch-controls {
+    gap: 25px;
+}
+
+/* أزرار الفلاتر */
+
+.women-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* البحث */
+
+#women-watch-search {
+    width: 100%;
+    color: #F2D18B;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 12px;
+}
+
+/* قائمة الترتيب */
+
+#women-watch-sort {
+    padding: 12px 15px;
+    color: #D5B46B;
+    background: #111;
+    border: 1px solid rgba(206, 166, 64, 0.3);
+    outline: none;
+    cursor: pointer;
+}
+
+#women-watch-sort option {
+    color: #F2D18B;
+    background: #111;
+}
+
+
+/* =========================================
+   06 - WOMEN WATCHES GRID
+========================================= */
+
+#women-watches-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* =========================================
+   07 - WOMEN WATCH CARDS
+========================================= */
+
+#women-watches-grid .watch-card {
+    border-color: rgba(206, 166, 64, 0.3);
+
+    background: linear-gradient(
+        145deg,
+        #201C19,
+        #090909
+    );
+}
+
+#women-watches-grid .watch-card:hover {
+    border-color: #D5B46B;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(206, 166, 64, 0.16);
+}
+
+/* صور الساعات */
+
+#women-watches-grid .watch-image {
+    background-position: center;
+    background-size: cover;
+}
+
+/* زر المفضلة */
+
+#women-watches-grid .favorite-btn {
+    color: #D5B46B;
+}
+
+/* تفاصيل الساعة */
+
+#women-watches-grid [data-women-details] {
+    cursor: pointer;
+}
+
+
+/* =========================================
+   08 - WOMEN RESULTS
+========================================= */
+
+.women-watches .watch-results {
+    border-top-color: rgba(206, 166, 64, 0.25);
+    border-bottom-color: rgba(206, 166, 64, 0.25);
+}
+
+
+/* =========================================
+   09 - WOMEN MODAL
+========================================= */
+
+#women-watch-modal {
+    z-index: 10000;
+}
+
+#women-watch-modal .modal-content {
+    border-color: rgba(206, 166, 64, 0.55);
+}
+
+
+/* =========================================
+   10 - WOMEN TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    #women-watches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   11 - WOMEN MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .women-intro {
+        padding: 75px 18px 60px;
+    }
+
+    .women-intro .women-title {
+        font-size: 42px;
+        letter-spacing: 2px;
+    }
+
+    .women-intro > p {
+        font-size: 12px;
+    }
+
+    .women-watches {
+        width: 92%;
+        padding-bottom: 70px;
+    }
+
+    .women-featured {
+        min-height: 420px;
+        background-position: 60% center;
+    }
+
+    .women-featured .featured-content {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .women-featured .featured-content h3 {
+        font-size: 36px;
+    }
+
+    .women-filters {
+        gap: 8px;
+    }
+
+    .women-filters .filter-btn {
+        padding: 9px 11px;
+        font-size: 9px;
+    }
+
+    #women-watches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #women-watches-grid .watch-image {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================
+   12 - VERY SMALL SCREENS
+========================================= */
+
+@media (max-width: 360px) {
+
+    #women-watches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #women-watches-grid .watch-image {
+        height: 280px;
+    }
+
+}
+
+
+
+/* =============================================
+   SECTION 03 - CRAFTSMANSHIP
+   فن صناعة الساعات
+============================================= */
+.sec3{
+    
+    background:url(SECTION-3/back-sec3.png) center center/cover no-repeat;
+    border-top: 3px solid #F5D078;
+    border-bottom: 3px solid #F5D078;
+
+    box-shadow:
+    0 -2px 8px #FFD978,
+    0 -4px 18px rgba(255, 215, 120, 0.8),
+    0 2px 8px #FFD978,
+    0 4px 18px rgba(255, 215, 120, 0.8),
+    inset 0 2px 8px rgba(140, 100, 37, 0.4);
+   
+
+}
+
+
+
+
+/* =============================================
+   ROYAL TIME - INTRO SECTION
+============================================= */
+
+.royal-intro {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 20px 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* =============================================
+   SUBTITLE
+============================================= */
+
+.royal-intro-subtitle {
+    color: #E8BD63;
+    font-size: clamp(13px, 1.2vw, 17px);
+    letter-spacing: 9px;
+    font-weight: 500;
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 0 8px rgba(242, 209, 139, 0.5),
+        0 0 18px rgba(201, 154, 60, 0.3);
+
+    opacity: 0;
+    animation:
+        introReveal 1.3s cubic-bezier(.16,1,.3,1) 0.2s forwards,
+        introGlow 4s ease-in-out 1.7s infinite;
+}
+
+/* =============================================
+   MAIN TITLE
+============================================= */
+
+.royal-intro-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 75px);
+    line-height: 1.05;
+    font-weight: 500;
+    margin: 0;
+    text-transform: uppercase;
+
+    opacity: 0;
+    animation:
+        introReveal 1.6s cubic-bezier(.16,1,.3,1) 0.5s forwards,
+        introGlow 4s ease-in-out 2.2s infinite;
+}
+
+.royal-intro-title span {
+    display: block;
+}
+
+.royal-intro-title span:first-child {
+    color: #F5EAD5;
+    font-size: 0.72em;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.royal-intro-title span:last-child {
+    background: linear-gradient(
+        to bottom,
+        #FFF4D5,
+        #F2D18B,
+        #C99A3C,
+        #8C6425
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 0 8px rgba(226, 177, 82, 0.4));
+    letter-spacing: 1px;
+}
+
+/* =============================================
+   GOLDEN DIVIDER
+============================================= */
+
+.royal-intro-divider {
+    width: min(450px, 75%);
+    height: 2px;
+    margin: 22px 0 18px;
+
+    position: relative;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        #8C6425,
+        #F2D18B,
+        #FFF3D0,
+        #F2D18B,
+        #8C6425,
+        transparent
+    );
+
+    box-shadow:
+        0 0 6px #D9A441,
+        0 0 14px rgba(255, 215, 120, 0.7);
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    animation: dividerReveal 1.4s ease 1.2s forwards;
+}
+
+.royal-intro-divider span {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+
+    background: #F2D18B;
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%) rotate(45deg);
+    border: 1px solid #8C6425;
+
+    box-shadow:
+        0 0 8px #FFD978,
+        0 0 16px #D9A441;
+
+    animation: diamondGlow 3s ease-in-out 2.5s infinite;
+}
+
+/* =============================================
+   DESCRIPTION
+============================================= */
+
+.royal-intro-description {
+    color: #E8DDC9;
+    font-family: Georgia, serif;
+    font-size: clamp(14px, 1.5vw, 19px);
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    margin: 0;
+
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+
+    opacity: 0;
+    animation: descriptionReveal 1.5s ease 1.5s forwards;
+}
+
+/* =============================================
+   NEW ANIMATIONS
+============================================= */
+
+@keyframes introReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(12px);
+    }
+
+    60% {
+        opacity: 0.8;
+        filter: blur(2px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes introGlow {
+    0%, 100% {
+        text-shadow: 0 0 3px rgba(231,185,79,0.2);
+    }
+
+    50% {
+        text-shadow:
+            0 0 5px #E7B94F,
+            0 0 12px rgba(255,215,120,0.7),
+            0 0 25px rgba(201,154,60,0.5);
+    }
+}
+
+@keyframes dividerReveal {
+    from {
+        transform: scaleX(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scaleX(1);
+        opacity: 1;
+    }
+}
+
+@keyframes diamondGlow {
+    0%, 100% {
+        box-shadow:
+            0 0 8px #FFD978,
+            0 0 16px #D9A441;
+    }
+
+    50% {
+        box-shadow:
+            0 0 12px #FFF3D0,
+            0 0 25px #FFD978,
+            0 0 35px #D9A441;
+    }
+}
+
+@keyframes descriptionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* =============================================
+   RESPONSIVE - TABLET
+============================================= */
+
+@media (max-width: 768px) {
+    .royal-intro {
+        width: 94%;
+        padding: 55px 10px 30px;
+    }
+
+    .royal-intro-subtitle {
+        letter-spacing: 6px;
+        margin-bottom: 18px;
+    }
+
+    .royal-intro-title {
+        font-size: clamp(32px, 7vw, 52px);
+    }
+
+    .royal-intro-divider {
+        margin: 19px 0 15px;
+    }
+}
+
+/* =============================================
+   RESPONSIVE - MOBILE
+============================================= */
+
+@media (max-width: 480px) {
+    .royal-intro {
+        width: 96%;
+        padding: 45px 5px 25px;
+    }
+
+    .royal-intro-subtitle {
+        font-size: 12px;
+        letter-spacing: 5px;
+    }
+
+    .royal-intro-title {
+        font-size: clamp(27px, 8vw, 38px);
+    }
+
+    .royal-intro-title span:first-child {
+        letter-spacing: 2px;
+    }
+
+    .royal-intro-title span:last-child {
+        letter-spacing: 0;
+    }
+
+    .royal-intro-divider {
+        width: 80%;
+        margin: 17px 0 13px;
+    }
+
+    .royal-intro-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+}
+
+/* =============================================
+   ACCESSIBILITY
+============================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .royal-intro-subtitle,
+    .royal-intro-title,
+    .royal-intro-divider,
+    .royal-intro-divider span,
+    .royal-intro-description {
+        animation: none;
+        opacity: 1;
+        filter: none;
+        transform: none;
+    }
+}
+
+
+
+
+/* =============================================
+   SECTION 03 - CRAFTSMANSHIP
+   LUXURY WATCHES GALLERY
+============================================= */
+
+
+/* =============================================
+   01 - GALLERY CONTAINER
+============================================= */
+
+.gallery-sec3 {
+    width: 100%;
+    max-width: 1250px;
+
+    height: 330px;
+
+    margin: 20px auto 35px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    perspective: 1200px;
+}
+
+
+/* =============================================
+   02 - GALLERY VIEWPORT
+============================================= */
+
+.gallery-viewport-sec3 {
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* =============================================
+   03 - GALLERY TRACK
+============================================= */
+
+.gallery-track-sec3 {
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+
+    transform-style: preserve-3d;
+}
+
+
+/* =============================================
+   04 - WATCH CARDS
+============================================= */
+
+.card-sec3 {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    padding: 0;
+
+    border: 2px solid #C99A3C;
+
+    background: #080604;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transform-style: preserve-3d;
+
+    box-shadow:
+        0 0 8px rgba(201, 154, 60, 0.5),
+        0 0 20px rgba(201, 154, 60, 0.2);
+
+    transition:
+        transform 0.8s cubic-bezier(.2,.8,.2,1),
+        opacity 0.8s ease,
+        width 0.8s ease,
+        height 0.8s ease,
+        box-shadow 0.5s ease;
+
+    outline: none;
+}
+
+
+/* الصور داخل الكروت */
+
+.card-sec3 img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.7s ease,
+        filter 0.5s ease;
+}
+
+
+/* =============================================
+   05 - CENTER CARD
+============================================= */
+
+.card-sec3:nth-child(3) {
+    width: 250px;
+    height: 185px;
+
+    z-index: 5;
+
+    opacity: 1;
+
+    transform:
+        translate(-50%, -50%)
+        translateZ(100px);
+
+    border: 3px solid #F5D078;
+
+    box-shadow:
+        0 0 8px #FFD978,
+        0 0 20px rgba(255, 190, 70, 0.8),
+        0 0 40px rgba(201, 154, 60, 0.4);
+}
+
+
+/* =============================================
+   06 - LEFT SIDE CARD
+============================================= */
+
+.card-sec3:nth-child(2) {
+    width: 180px;
+    height: 155px;
+
+    z-index: 4;
+
+    opacity: 1;
+
+    transform:
+        translate(-145%, -50%)
+        rotateY(15deg)
+        translateZ(-20px);
+}
+
+
+/* =============================================
+   07 - FAR LEFT CARD
+============================================= */
+
+.card-sec3:nth-child(1) {
+    width: 150px;
+    height: 135px;
+
+    z-index: 3;
+
+    opacity: 1;
+
+    transform:
+        translate(-220%, -50%)
+        rotateY(22deg)
+        translateZ(-70px);
+}
+
+
+/* =============================================
+   08 - RIGHT SIDE CARD
+============================================= */
+
+.card-sec3:nth-child(4) {
+    width: 180px;
+    height: 155px;
+
+    z-index: 4;
+
+    opacity: 1;
+
+    transform:
+        translate(45%, -50%)
+        rotateY(-15deg)
+        translateZ(-20px);
+}
+
+
+/* =============================================
+   09 - FAR RIGHT CARD
+============================================= */
+
+.card-sec3:nth-child(5) {
+    width: 150px;
+    height: 135px;
+
+    z-index: 3;
+
+    opacity: 1;
+
+    transform:
+        translate(120%, -50%)
+        rotateY(-22deg)
+        translateZ(-70px);
+}
+
+
+/* =============================================
+   10 - HIDE EXTRA WATCHES
+============================================= */
+
+.card-sec3:nth-child(n+6) {
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transform:
+        translate(-50%, -50%)
+        scale(0.5);
+}
+
+
+/* =============================================
+   11 - GOLDEN HOVER EFFECT
+============================================= */
+
+.card-sec3:hover {
+    border-color: #FFF0B5;
+
+    box-shadow:
+        0 0 10px #FFF0B5,
+        0 0 25px #FFD978,
+        0 0 45px rgba(255, 190, 70, 0.8);
+}
+
+.card-sec3:hover img {
+    filter: brightness(1.2);
+    transform: scale(1.08);
+}
+
+
+/* =============================================
+   12 - NUMBER OVERLAY
+============================================= */
+
+.card-number-sec3 {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) scale(0.5);
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #FFF3D0;
+
+    font-size: 27px;
+    font-weight: bold;
+
+    border: 2px solid #F5D078;
+
+    border-radius: 50%;
+
+    background: rgba(10, 7, 3, 0.75);
+
+    box-shadow:
+        0 0 10px #FFD978,
+        0 0 25px rgba(255, 190, 70, 0.8);
+
+    opacity: 0;
+
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+
+    pointer-events: none;
+}
+
+.card-sec3:hover .card-number-sec3 {
+    opacity: 1;
+
+    transform: translate(-50%, -50%) scale(1);
+}
+
+
+/* =============================================
+   13 - NAVIGATION ARROWS
+============================================= */
+
+.arrow-sec3 {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 10;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #F5D078;
+
+    font-size: 20px;
+
+    border: 1px solid #C99A3C;
+
+    border-radius: 50%;
+
+    background: rgba(10, 7, 3, 0.85);
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(255, 215, 120, 0.4);
+
+    transition: 0.4s ease;
+}
+
+.prev-sec3 {
+    left: 5px;
+}
+
+.next-sec3 {
+    right: 5px;
+}
+
+.arrow-sec3:hover {
+    color: #080604;
+
+    background: #F5D078;
+
+    box-shadow:
+        0 0 12px #FFD978,
+        0 0 25px #C99A3C;
+
+    transform: translateY(-50%) scale(1.12);
+}
+
+
+/* =============================================
+   14 - IMAGE PREVIEW OVERLAY
+============================================= */
+
+.preview-sec3 {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.92);
+
+    backdrop-filter: blur(12px);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: 0.4s ease;
+}
+
+
+/* الصورة الكبيرة */
+
+.preview-image-sec3 {
+    width: min(75vw, 550px);
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: contain;
+
+    padding: 10px;
+
+    background: #080604;
+
+    border: 2px solid #F5D078;
+
+    box-shadow:
+        0 0 12px #FFD978,
+        0 0 35px rgba(255, 190, 70, 0.6);
+
+    transform: scale(0.7);
+
+    transition: 0.5s ease;
+}
+
+
+/* زر الإغلاق */
+
+.close-preview-sec3 {
+    position: absolute;
+
+    top: 30px;
+    right: 35px;
+
+    width: 45px;
+    height: 45px;
+
+    color: #F5D078;
+
+    font-size: 35px;
+
+    border: 1px solid #C99A3C;
+
+    border-radius: 50%;
+
+    background: #100B05;
+
+    cursor: pointer;
+}
+
+
+/* =============================================
+   SECTION 03 - CRAFTSMANSHIP
+   LUXURY GALLERY ANIMATIONS
+============================================= */
+
+
+/* =============================================
+   01 - GALLERY ENTRANCE
+============================================= */
+
+@keyframes galleryReveal-sec3 {
+
+    0% {
+        opacity: 0;
+        filter: blur(12px);
+    }
+
+    100% {
+        opacity: 1;
+        filter: blur(0);
+    }
+
+}
+
+.gallery-sec3 {
+    animation: galleryReveal-sec3 1.5s ease both;
+}
+
+
+/* =============================================
+   02 - WATCH CARDS REVEAL
+============================================= */
+
+@keyframes cardReveal-sec3 {
+
+    0% {
+        opacity: 0;
+        filter: blur(8px) brightness(0.4);
+    }
+
+    70% {
+        filter: blur(1px) brightness(1.2);
+    }
+
+    100% {
+        opacity: 1;
+        filter: blur(0) brightness(1);
+    }
+
+}
+
+.card-sec3:nth-child(1) {
+    animation: cardReveal-sec3 1.2s ease both;
+    animation-delay: 0.3s;
+}
+
+.card-sec3:nth-child(2) {
+    animation: cardReveal-sec3 1.2s ease both;
+    animation-delay: 0.5s;
+}
+
+.card-sec3:nth-child(3) {
+    animation: cardReveal-sec3 1.4s ease both;
+    animation-delay: 0.7s;
+}
+
+.card-sec3:nth-child(4) {
+    animation: cardReveal-sec3 1.2s ease both;
+    animation-delay: 0.9s;
+}
+
+.card-sec3:nth-child(5) {
+    animation: cardReveal-sec3 1.2s ease both;
+    animation-delay: 1.1s;
+}
+
+
+/* =============================================
+   03 - CENTER CARD GOLDEN PULSE
+============================================= */
+
+@keyframes centerGlow-sec3 {
+
+    0%, 100% {
+        box-shadow:
+            0 0 8px #FFD978,
+            0 0 20px rgba(255, 190, 70, 0.5),
+            0 0 35px rgba(201, 154, 60, 0.2);
+    }
+
+    50% {
+        box-shadow:
+            0 0 12px #FFF0B5,
+            0 0 30px #FFD978,
+            0 0 55px rgba(255, 190, 70, 0.65);
+    }
+
+}
+
+.card-sec3:nth-child(3) {
+    animation:
+        cardReveal-sec3 1.4s ease both,
+        centerGlow-sec3 3.5s ease-in-out infinite;
+
+    animation-delay: 0.7s, 2.1s;
+}
+
+
+/* =============================================
+   04 - GOLDEN LIGHT SWEEP
+============================================= */
+
+.card-sec3::after {
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+    left: -100%;
+
+    width: 55%;
+    height: 200%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 240, 181, 0.08),
+        rgba(255, 240, 181, 0.45),
+        rgba(255, 240, 181, 0.08),
+        transparent
+    );
+
+    transform: rotate(25deg);
+
+    pointer-events: none;
+
+    z-index: 1;
+
+    animation: goldenSweep-sec3 5s ease-in-out infinite;
+}
+
+@keyframes goldenSweep-sec3 {
+
+    0%, 65% {
+        left: -100%;
+        opacity: 0;
+    }
+
+    70% {
+        opacity: 1;
+    }
+
+    100% {
+        left: 160%;
+        opacity: 0;
+    }
+
+}
+
+
+/* =============================================
+   05 - CARD NUMBER GLOW
+============================================= */
+
+@keyframes numberGlow-sec3 {
+
+    0%, 100% {
+        box-shadow:
+            0 0 8px #FFD978,
+            0 0 16px rgba(255, 190, 70, 0.5);
+    }
+
+    50% {
+        box-shadow:
+            0 0 14px #FFF0B5,
+            0 0 28px #FFD978,
+            0 0 40px rgba(255, 190, 70, 0.8);
+    }
+
+}
+
+.card-number-sec3 {
+    animation: numberGlow-sec3 2.5s ease-in-out infinite;
+}
+
+
+/* =============================================
+   06 - NAVIGATION ARROWS FLOAT
+============================================= */
+
+@keyframes arrowFloat-sec3 {
+
+    0%, 100% {
+        box-shadow:
+            0 0 6px rgba(255, 215, 120, 0.3);
+    }
+
+    50% {
+        box-shadow:
+            0 0 12px #FFD978,
+            0 0 24px rgba(201, 154, 60, 0.5);
+    }
+
+}
+
+.arrow-sec3 {
+    animation: arrowFloat-sec3 3s ease-in-out infinite;
+}
+
+.next-sec3 {
+    animation-delay: 1.5s;
+}
+
+
+/* =============================================
+   07 - PREVIEW IMAGE ENTRANCE
+============================================= */
+
+@keyframes previewReveal-sec3 {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.75);
+        filter: blur(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+
+}
+
+/* يتفعل عند إضافة كلاس active-sec3 */
+
+.preview-sec3.active-sec3 {
+    opacity: 1;
+    visibility: visible;
+}
+
+.preview-sec3.active-sec3 .preview-image-sec3 {
+    animation: previewReveal-sec3 0.65s cubic-bezier(.2,.8,.2,1) both;
+}
+
+
+/* =============================================
+   08 - REDUCED MOTION ACCESSIBILITY
+============================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-sec3,
+    .card-sec3,
+    .card-sec3::after,
+    .card-number-sec3,
+    .arrow-sec3 {
+        animation: none !important;
+    }
+
+}
+
+
+
+
+/* =============================================
+   15 - RESPONSIVE TABLETS
+============================================= */
+
+@media (max-width: 768px) {
+
+    .gallery-sec3 {
+        height: 280px;
+    }
+
+    .card-sec3:nth-child(3) {
+        width: 210px;
+        height: 165px;
+    }
+
+    .card-sec3:nth-child(2),
+    .card-sec3:nth-child(4) {
+        width: 145px;
+        height: 130px;
+    }
+
+    .card-sec3:nth-child(1),
+    .card-sec3:nth-child(5) {
+        width: 115px;
+        height: 110px;
+    }
+
+    .arrow-sec3 {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+}
+
+
+/* =============================================
+   16 - RESPONSIVE MOBILE
+============================================= */
+
+@media (max-width: 480px) {
+
+    .gallery-sec3 {
+        height: 230px;
+    }
+
+    .card-sec3:nth-child(3) {
+        width: 165px;
+        height: 135px;
+    }
+
+    .card-sec3:nth-child(2),
+    .card-sec3:nth-child(4) {
+        width: 105px;
+        height: 105px;
+    }
+
+    .card-sec3:nth-child(1),
+    .card-sec3:nth-child(5) {
+        width: 85px;
+        height: 85px;
+    }
+
+    .arrow-sec3 {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .preview-image-sec3 {
+        width: 85vw;
+    }
+
+    .close-preview-sec3 {
+        top: 15px;
+        right: 15px;
+    }
+
+}
+
+
+
+
+/* =============================================
+   SECTION 04 - ROYAL FEATURES
+   LUXURY GOLDEN DESIGN
+============================================= */
+
+.features-sec3 {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    align-items: center;
+
+    padding: 15px 5% 40px;
+
+    margin-top: 10px;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    box-sizing: border-box;
+
+}
+
+
+/* =============================================
+   FEATURE CARD
+============================================= */
+
+.feature-card-sec3 {
+
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    padding: 5px 8px;
+
+}
+
+
+/* الفواصل الذهبية */
+
+.feature-card-sec3:not(:last-child)::after {
+
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 1px;
+
+    height: 65px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #A87928,
+        #F5D078,
+        #A87928,
+        transparent
+    );
+
+}
+
+
+/* =============================================
+   FEATURE ICON
+============================================= */
+
+.feature-icon-sec3 {
+
+    color: #E7B94F;
+
+    font-size: 34px;
+
+    margin-bottom: 8px;
+
+    text-shadow:
+        0 0 8px rgba(255, 190, 70, 0.5),
+        0 0 20px rgba(201, 154, 60, 0.3);
+
+    transition: 0.5s ease;
+
+}
+
+
+/* =============================================
+   FEATURE TITLE
+============================================= */
+
+.feature-card-sec3 h3 {
+
+    color: #F5D78C;
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    margin: 0 0 5px;
+
+    letter-spacing: 0.2px;
+
+}
+
+
+/* =============================================
+   FEATURE DESCRIPTION
+============================================= */
+
+.feature-card-sec3 p {
+
+    color: #E8E0D0;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    margin: 0;
+
+}
+
+
+/* =============================================
+   HOVER EFFECT
+============================================= */
+
+.feature-card-sec3:hover .feature-icon-sec3 {
+
+    color: #FFF0B5;
+
+    transform: translateY(-5px) scale(1.12);
+
+    text-shadow:
+        0 0 12px #FFD978,
+        0 0 30px #C99A3C;
+
+}
+
+
+/* =============================================
+   TABLET RESPONSIVE
+============================================= */
+
+@media (max-width: 768px) {
+
+    .features-sec3 {
+
+        padding: 20px 2% 35px;
+
+    }
+
+    .feature-icon-sec3 {
+
+        font-size: 28px;
+
+    }
+
+    .feature-card-sec3 h3 {
+
+        font-size: 11px;
+
+    }
+
+    .feature-card-sec3 p {
+
+        font-size: 10px;
+
+    }
+
+}
+
+
+/* =============================================
+   MOBILE RESPONSIVE
+============================================= */
+
+@media (max-width: 480px) {
+
+    .features-sec3 {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        row-gap: 25px;
+
+        padding: 25px 5% 45px;
+
+    }
+
+    .feature-card-sec3:nth-child(2)::after {
+
+        display: none;
+
+    }
+
+    .feature-card-sec3:nth-child(1),
+    .feature-card-sec3:nth-child(3) {
+
+        border-right: none;
+
+    }
+
+    .feature-icon-sec3 {
+
+        font-size: 30px;
+
+    }
+
+    .feature-card-sec3 h3 {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+
+/* =============================================
+   SECTION 04 - THE LEGACY OF TIME
+============================================= */
+
+
+.sec4 {
+    width: 100%;
+    min-height: 480px;
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.96) 0%,
+            rgba(0, 0, 0, 0.78) 28%,
+            rgba(0, 0, 0, 0.25) 55%,
+            rgba(0, 0, 0, 0.05) 100%
+        ),
+        url("SECTION-4/back-sec4.jpg") center 45% / cover no-repeat;
+
+    border-bottom: 1px solid rgba(218, 170, 80, 0.5);
+
+    isolation: isolate;
+}
+
+
+/* =============================================
+   GOLDEN LIGHT EFFECT
+============================================= */
+
+.sec4::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 25% 50%,
+            rgba(194, 139, 48, 0.13),
+            transparent 45%
+        );
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+
+
+/* =============================================
+   LEGACY CONTENT
+============================================= */
+
+.legacy-content {
+    width: 48%;
+    max-width: 650px;
+
+    padding: 55px 0 55px 7%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    position: relative;
+    z-index: 2;
+
+    animation: legacyReveal 1.5s ease both;
+}
+
+
+/* =============================================
+   SUBTITLE
+============================================= */
+
+.legacy-subtitle {
+    color: #E8BD63;
+
+    font-size: clamp(15px, 1.5vw, 22px);
+
+    letter-spacing: 7px;
+    font-weight: 400;
+
+    margin-bottom: -5px;
+
+    text-shadow: 0 0 15px rgba(232, 189, 99, 0.4);
+}
+
+
+/* =============================================
+   MAIN TITLE
+============================================= */
+
+.legacy-title {
+    font-family: Georgia, serif;
+
+    font-size: clamp(75px, 10vw, 150px);
+
+    font-weight: 400;
+    line-height: 1;
+
+    letter-spacing: 5px;
+
+    margin: 0;
+
+    background: linear-gradient(
+        180deg,
+        #FFF4D5 5%,
+        #E8BD63 45%,
+        #A87827 85%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(
+        0 0 18px rgba(218, 170, 80, 0.25)
+    );
+}
+
+
+/* =============================================
+   DESCRIPTION
+============================================= */
+
+.legacy-description {
+    color: #E2D8C7;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(15px, 1.4vw, 19px);
+
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+
+    margin: 15px 0 25px;
+
+    max-width: 400px;
+}
+
+
+/* =============================================
+   HERITAGE BUTTON
+============================================= */
+
+.legacy-btn {
+    min-height: 45px;
+
+    padding: 0 24px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    text-decoration: none;
+
+    color: #E8BD63;
+
+    font-size: 12px;
+    letter-spacing: 1.5px;
+
+    border: 1px solid #B98B3D;
+    border-radius: 40px;
+
+    background: rgba(15, 12, 8, 0.65);
+
+    box-shadow:
+        0 0 15px rgba(218, 170, 80, 0.08),
+        inset 0 0 12px rgba(218, 170, 80, 0.04);
+
+    transition: all 0.4s ease;
+}
+
+.legacy-btn span {
+    font-size: 20px;
+
+    transition: transform 0.4s ease;
+}
+
+.legacy-btn:hover {
+    background: linear-gradient(
+        135deg,
+        #A87827,
+        #E8BD63
+    );
+
+    color: #100D08;
+
+    box-shadow:
+        0 0 25px rgba(218, 170, 80, 0.4);
+
+    transform: translateY(-3px);
+}
+
+.legacy-btn:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =============================================
+   ENTRANCE ANIMATION
+============================================= */
+
+@keyframes legacyReveal {
+
+    from {
+        opacity: 0;
+        transform: translateX(-45px);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+        filter: blur(0);
+    }
+
+}
+
+
+/* =============================================
+   RESPONSIVE DESIGN
+============================================= */
+
+@media (max-width: 768px) {
+
+    .sec4 {
+        min-height: 430px;
+
+        background-position: 58% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(0, 0, 0, 0.92),
+                rgba(0, 0, 0, 0.65),
+                rgba(0, 0, 0, 0.35)
+            ),
+            url("SECTION-4/hero.jpg");
+    }
+
+    .legacy-content {
+        width: 85%;
+        padding: 45px 0 45px 6%;
+    }
+
+    .legacy-subtitle {
+        letter-spacing: 4px;
+    }
+
+    .legacy-title {
+        font-size: clamp(65px, 15vw, 100px);
+    }
+
+    .legacy-description {
+        font-size: 15px;
+    }
+
+    .legacy-btn {
+        font-size: 10px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .sec4 {
+        min-height: 380px;
+    }
+
+    .legacy-title {
+        font-size: 62px;
+    }
+
+}
+
+
+
+
+/* =============================================
+   SECTION 04 - HISTORICAL GALLERY
+============================================= */
+
+.heritage-gallery {
+    width: 100%;
+    padding: 100px 6% 75px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(155, 112, 45, 0.10),
+            transparent 55%
+        ),
+        #080807;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* =============================================
+   GALLERY HEADING
+============================================= */
+
+.heritage-heading {
+    text-align: center;
+    margin: 0 auto 65px;
+}
+
+.heritage-kicker {
+    display: block;
+
+    color: #CBA45C;
+    font-size: 12px;
+    letter-spacing: 7px;
+
+    margin-bottom: 18px;
+}
+
+.heritage-heading h2 {
+    color: #F0E7D5;
+
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 65px);
+
+    font-weight: 400;
+    line-height: 1.2;
+
+    letter-spacing: 2px;
+
+    margin: 0;
+}
+
+.heritage-heading h2 span {
+    display: block;
+
+    color: #CBA45C;
+
+    font-style: italic;
+
+    text-shadow:
+        0 0 25px rgba(203, 164, 92, 0.18);
+}
+
+.heritage-heading p {
+    color: #A9A094;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+
+    letter-spacing: 1px;
+
+    margin: 20px 0 25px;
+}
+
+.heritage-line {
+    width: 90px;
+    height: 1px;
+
+    margin: auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D6AF68,
+        transparent
+    );
+
+    box-shadow: 0 0 12px #A87827;
+}
+
+
+/* =============================================
+   GALLERY GRID
+============================================= */
+
+.heritage-grid {
+    width: 100%;
+    max-width: 1450px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* =============================================
+   IMAGE CARDS
+============================================= */
+
+.heritage-card {
+    height: 480px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #15120D;
+
+    border: 1px solid rgba(203, 164, 92, 0.17);
+
+    isolation: isolate;
+
+    opacity: 0;
+    transform: translateY(60px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s cubic-bezier(.16,1,.3,1),
+        border-color .5s ease;
+
+    cursor: pointer;
+}
+
+.heritage-card-large {
+    height: 560px;
+}
+
+.heritage-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* IMAGE */
+
+.heritage-card img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    filter: grayscale(35%) brightness(.72);
+
+    transform: scale(1.03);
+
+    transition:
+        transform 1.4s cubic-bezier(.16,1,.3,1),
+        filter 1s ease;
+}
+
+
+/* DARK OVERLAY */
+
+.heritage-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,.05) 15%,
+        rgba(0,0,0,.12) 40%,
+        rgba(0,0,0,.88) 100%
+    );
+
+    transition: background .6s ease;
+}
+
+
+/* CARD NUMBER */
+
+.heritage-number {
+    position: absolute;
+
+    top: 25px;
+    left: 28px;
+
+    color: rgba(232, 189, 99, .85);
+
+    font-family: Georgia, serif;
+    font-size: 35px;
+
+    font-style: italic;
+
+    text-shadow: 0 0 15px rgba(218,170,80,.3);
+}
+
+
+/* CARD CONTENT */
+
+.heritage-info {
+    position: absolute;
+
+    left: 35px;
+    right: 25px;
+    bottom: 35px;
+
+    z-index: 2;
+
+    transform: translateY(15px);
+
+    transition: transform .7s ease;
+}
+
+.heritage-info span {
+    color: #E8BD63;
+
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.heritage-info h3 {
+    color: #F5EBDD;
+
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 38px);
+
+    font-weight: 400;
+
+    letter-spacing: 1px;
+
+    margin: 12px 0;
+}
+
+.heritage-info p {
+    color: rgba(239, 229, 210, .75);
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    max-width: 340px;
+
+    margin: 0;
+}
+
+
+/* GOLDEN CORNER */
+
+.heritage-corner {
+    position: absolute;
+
+    inset: 15px;
+
+    border: 1px solid rgba(232, 189, 99, 0);
+
+    pointer-events: none;
+
+    transition: border-color .6s ease;
+}
+
+
+/* =============================================
+   HOVER EFFECTS
+============================================= */
+
+.heritage-card:hover {
+    border-color: rgba(232, 189, 99, .7);
+}
+
+.heritage-card:hover img {
+    transform: scale(1.13);
+
+    filter: grayscale(0%) brightness(.85);
+}
+
+.heritage-card:hover .heritage-info {
+    transform: translateY(0);
+}
+
+.heritage-card:hover .heritage-corner {
+    border-color: rgba(232, 189, 99, .55);
+}
+
+
+/* =============================================
+   GALLERY FOOTER
+============================================= */
+
+.heritage-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 65px;
+}
+
+.heritage-footer span {
+    width: 75px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #A87827
+    );
+}
+
+.heritage-footer span:last-child {
+    transform: rotate(180deg);
+}
+
+.heritage-footer p {
+    color: #CBA45C;
+
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+
+/* =============================================
+   RESPONSIVE
+============================================= */
+
+@media (max-width: 768px) {
+
+    .heritage-gallery {
+        padding: 75px 5% 55px;
+    }
+
+    .heritage-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .heritage-card,
+    .heritage-card-large {
+        height: 430px;
+    }
+
+    .heritage-info {
+        left: 25px;
+        bottom: 28px;
+    }
+
+    .heritage-heading {
+        margin-bottom: 45px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .heritage-card,
+    .heritage-card-large {
+        height: 360px;
+    }
+
+    .heritage-info h3 {
+        font-size: 26px;
+    }
+
+    .heritage-number {
+        font-size: 28px;
+    }
+
+    .heritage-footer {
+        gap: 10px;
+    }
+
+    .heritage-footer p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+}
+
+  
+/* =========================================
+   07 - EXCLUSIVE OFFERS
+========================================= */
+
+.offers-section {
+    position: relative;
+    width: 100%;
+    padding: 110px 0 65px;
+     background:
+        radial-gradient(
+            ellipse at 85% 15%,
+            rgba(184, 134, 11, 0.13),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 10% 85%,
+            rgba(218, 165, 32, 0.08),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #080808 0%,
+            #11100D 45%,
+            #080808 100%
+        );
+
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    isolation: isolate;
+    border-bottom: 3px solid rgba(59, 45, 4, 0.781);
+}
+
+
+
+
+/* BACKGROUND GLOW */
+
+.offers-bg-glow {
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    top: 0;
+    right: -180px;
+    background: radial-gradient(circle, rgba(205, 157, 65, .12), transparent 70%);
+    filter: blur(35px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* MOVING LIGHT BEAM */
+
+.offers-light-beam {
+    position: absolute;
+    top: 0;
+    left: -40%;
+    width: 35%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #9c6b24,
+        #fff0b0,
+        #d7a947,
+        transparent
+    );
+    box-shadow:
+        0 0 12px #d7a947,
+        0 0 30px rgba(255, 195, 75, .65);
+    animation: offersBeam 6s linear infinite;
+    z-index: 3;
+    pointer-events: none;
+}
+
+@keyframes offersBeam {
+    0% {
+        left: -40%;
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    85% {
+        opacity: 1;
+    }
+
+    100% {
+        left: 110%;
+        opacity: 0;
+    }
+}
+
+
+/* CONTAINER */
+
+.offers-container {
+    position: relative;
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* HEADER */
+
+.offers-header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.offers-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #dfb45e;
+    font-size: 17px;
+    letter-spacing: 5px;
+    margin-bottom: 35px;
+}
+
+.brand-crown {
+    font-size: 30px;
+    color: #d6aa54;
+}
+
+.offers-overline {
+    display: block;
+    color: #b98e43;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.offers-heading h2 {
+    display: flex;
+    flex-direction: column;
+    font-family: Georgia, serif;
+    font-size: clamp(43px, 7vw, 92px);
+    line-height: .95;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin: 0;
+    color: #f3eee4;
+}
+
+.offers-heading h2 span {
+    background: linear-gradient(
+        100deg,
+        #8e6024,
+        #f6d68b,
+        #c28b36,
+        #fff0b2,
+        #8e6024
+    );
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: goldText 5s linear infinite;
+}
+
+@keyframes goldText {
+    to {
+        background-position: 200% center;
+    }
+}
+
+.offers-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    margin: 28px auto 20px;
+}
+
+.offers-divider span {
+    width: 75px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #b98e43);
+}
+
+.offers-divider span:last-child {
+    transform: rotate(180deg);
+}
+
+.offers-divider i {
+    color: #e6bd68;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.offers-heading p {
+    font-size: 12px;
+    letter-spacing: 6px;
+    color: #d8d0c1;
+    margin: 0;
+}
+
+.offers-description {
+    color: #898276;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 22px;
+}
+
+
+/* MAIN */
+
+.offers-main {
+    display: grid;
+    grid-template-columns: 245px 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+
+/* COUNTDOWN */
+
+.countdown-box {
+    position: relative;
+    padding: 28px 15px;
+    text-align: center;
+    border: 1px solid rgba(207, 159, 73, .65);
+    border-radius: 8px;
+    background: linear-gradient(
+        145deg,
+        rgba(34, 28, 19, .85),
+        rgba(10, 10, 9, .95)
+    );
+    box-shadow:
+        0 0 25px rgba(199, 145, 48, .08),
+        inset 0 0 20px rgba(199, 145, 48, .04);
+}
+
+.countdown-icon {
+    font-size: 42px;
+    color: #dfb45e;
+    margin-bottom: 15px;
+}
+
+.countdown-label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #e5d6b5;
+    margin-bottom: 23px;
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+.time-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    min-width: 35px;
+}
+
+.time-unit span {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #e9bd65;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-unit small {
+    color: #aaa18f;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.countdown-timer b {
+    color: #c69a4c;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.countdown-line {
+    width: 65%;
+    height: 1px;
+    margin: 25px auto 17px;
+    background: linear-gradient(90deg, transparent, #d9a84d, transparent);
+    box-shadow: 0 0 9px #c9943c;
+}
+
+.countdown-box p {
+    color: #b9a47d;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+
+/* PRODUCT GRID */
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+
+/* OFFER CARD */
+
+.offer-card {
+    position: relative;
+    min-width: 0;
+    padding: 20px 12px 15px;
+    text-align: center;
+    border: 1px solid rgba(193, 146, 62, .48);
+    border-radius: 12px;
+    background: linear-gradient(
+        145deg,
+        rgba(31, 27, 20, .88),
+        rgba(9, 9, 8, .98)
+    );
+    overflow: hidden;
+    transition:
+        transform .45s ease,
+        border-color .45s ease,
+        box-shadow .45s ease;
+}
+
+.offer-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -110%;
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 219, 145, .09),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left .7s ease;
+    pointer-events: none;
+}
+
+.offer-card:hover::before {
+    left: 150%;
+}
+
+.offer-card:hover {
+    transform: translateY(-12px);
+    border-color: #e1b75f;
+    box-shadow:
+        0 12px 35px rgba(197, 143, 47, .15),
+        0 0 18px rgba(211, 169, 83, .1);
+}
+
+
+/* DISCOUNT */
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 53px;
+    height: 53px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5d68d, #bd872e);
+    color: #17110a;
+    box-shadow: 0 0 15px rgba(225, 176, 77, .25);
+    animation: badgeGlow 3s ease-in-out infinite;
+}
+
+.discount-badge span {
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.discount-badge small {
+    font-size: 9px;
+    font-weight: bold;
+}
+
+@keyframes badgeGlow {
+    0%, 100% {
+        box-shadow: 0 0 8px rgba(225, 176, 77, .2);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(225, 176, 77, .6);
+    }
+}
+
+
+/* WATCH IMAGE */
+
+.offer-image {
+    width: 100%;
+    height: 175px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform .6s ease;
+}
+
+.offer-card:hover .offer-image img {
+    transform: scale(1.12) rotate(-3deg);
+}
+
+
+/* OFFER INFO */
+
+.offer-category {
+    color: #b99a61;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+.offer-info h3 {
+    color: #f1e8d6;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin: 12px 0 15px;
+}
+
+.offer-prices {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.offer-prices del {
+    color: #8e8980;
+    font-size: 12px;
+}
+
+.offer-prices strong {
+    color: #e9bd65;
+    font-size: 21px;
+    font-family: Georgia, serif;
+}
+
+
+/* BUTTON */
+
+.offer-button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 11px 5px;
+    border-radius: 30px;
+    background: linear-gradient(100deg, #b6812e, #f5d68d, #bd8a36);
+    color: #171109;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    overflow: hidden;
+    transition: .35s ease;
+}
+
+.offer-button span {
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.offer-button:hover {
+    box-shadow: 0 0 20px rgba(224, 174, 83, .4);
+    filter: brightness(1.12);
+}
+
+.offer-button:hover span {
+    transform: translateX(5px);
+}
+
+
+/* BOTTOM TEXT */
+
+.offers-footer-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 65px;
+}
+
+.offers-footer-text span {
+    width: 90px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #bd9146);
+}
+
+.offers-footer-text span:last-child {
+    transform: rotate(180deg);
+}
+
+.offers-footer-text p {
+    color: #d9b15e;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-align: center;
+    margin: 0;
+}
+
+
+/* SCROLL REVEAL */
+
+.offers-header,
+.countdown-box,
+.offer-card,
+.offers-footer-text {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity .8s ease,
+        transform .8s cubic-bezier(.2, .8, .2, 1);
+}
+
+.offers-header.show-offer,
+.countdown-box.show-offer,
+.offer-card.show-offer,
+.offers-footer-text.show-offer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.offer-card:nth-child(1) {
+    transition-delay: .1s;
+}
+
+.offer-card:nth-child(2) {
+    transition-delay: .25s;
+}
+
+.offer-card:nth-child(3) {
+    transition-delay: .4s;
+}
+
+.offer-card:nth-child(4) {
+    transition-delay: .55s;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .offers-main {
+        grid-template-columns: 1fr;
+    }
+
+    .countdown-box {
+        width: min(100%, 430px);
+        margin: 0 auto;
+    }
+
+    .offers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .offer-image {
+        height: 210px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+
+    .offers-section {
+        padding: 75px 0 45px;
+    }
+
+    .offers-container {
+        width: 92%;
+    }
+
+    .offers-header {
+        margin-bottom: 40px;
+    }
+
+    .offers-brand {
+        font-size: 13px;
+        letter-spacing: 4px;
+        margin-bottom: 27px;
+    }
+
+    .brand-crown {
+        font-size: 24px;
+    }
+
+    .offers-overline {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .offers-heading h2 {
+        font-size: clamp(38px, 11vw, 55px);
+    }
+
+    .offers-divider {
+        margin: 22px auto 16px;
+    }
+
+    .offers-heading p {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .offers-description {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .countdown-box {
+        padding: 22px 8px;
+    }
+
+    .countdown-icon {
+        font-size: 34px;
+    }
+
+    .countdown-timer {
+        gap: 5px;
+    }
+
+    .time-unit {
+        min-width: 33px;
+    }
+
+    .time-unit span {
+        font-size: 23px;
+    }
+
+    .time-unit small {
+        font-size: 7px;
+    }
+
+    .offers-grid {
+        gap: 12px;
+    }
+
+    .offer-card {
+        padding: 15px 8px 12px;
+        border-radius: 9px;
+    }
+
+    .discount-badge {
+        width: 43px;
+        height: 43px;
+        top: 8px;
+        right: 7px;
+    }
+
+    .discount-badge span {
+        font-size: 13px;
+    }
+
+    .discount-badge small {
+        font-size: 7px;
+    }
+
+    .offer-image {
+        height: 145px;
+    }
+
+    .offer-category {
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    .offer-info h3 {
+        font-size: 11px;
+        margin: 10px 0;
+    }
+
+    .offer-prices {
+        gap: 6px;
+    }
+
+    .offer-prices del {
+        font-size: 10px;
+    }
+
+    .offer-prices strong {
+        font-size: 17px;
+    }
+
+    .offer-button {
+        font-size: 8px;
+        padding: 10px 3px;
+        gap: 5px;
+    }
+
+    .offers-footer-text {
+        gap: 10px;
+        margin-top: 40px;
+    }
+
+    .offers-footer-text span {
+        width: 25px;
+    }
+
+    .offers-footer-text p {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .offer-image {
+        height: 220px;
+    }
+
+    .offer-card {
+        padding: 20px;
+    }
+
+}
+
+
+
+
+
+
+/* ==========================================
+   ROYAL TIME - GOLDEN FRAME FOOTER
+========================================== */
+
+.royal-footer {
+    position: relative;
+    width: 100%;
+    padding: 110px 5% 35px;
+    
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 50%,
+        rgba(130, 87, 25, 0.12),
+        transparent 65%),
+        linear-gradient(135deg, #090909, #030303 65%, #100c06);
+    isolation: isolate;
+    color: #eee5d2;
+}
+
+
+/* BACKGROUND DECORATION */
+
+.footer-orbit {
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    border: 1px solid rgba(207, 164, 82, 0.08);
+    border-radius: 50%;
+    top: 50%;
+    left: -350px;
+    transform: translateY(-50%);
+    box-shadow:
+        0 0 0 35px rgba(207,164,82,0.025),
+        0 0 0 75px rgba(207,164,82,0.018);
+    z-index: -1;
+}
+
+.footer-glow {
+    position: absolute;
+    width: 500px;
+    height: 300px;
+    right: -150px;
+    top: 0;
+    background: rgba(184, 128, 37, 0.08);
+    filter: blur(100px);
+    z-index: -1;
+}
+
+
+/* MAIN FRAME */
+
+.footer-frame {
+    position: relative;
+    width: 100%;
+    max-width: 1450px;
+    margin: auto;
+    padding: 45px 45px 0;
+
+    border: 1px solid rgba(218, 174, 91, 0.65);
+    border-radius: 28px;
+
+    background:
+        linear-gradient(145deg,
+        rgba(24, 19, 11, 0.96),
+        rgba(5, 5, 5, 0.98) 55%,
+        rgba(23, 16, 7, 0.96));
+
+    box-shadow:
+        0 0 15px rgba(212, 163, 70, 0.18),
+        inset 0 0 25px rgba(210, 160, 65, 0.045);
+
+    transition: box-shadow 0.5s ease;
+}
+
+.footer-frame:hover {
+    box-shadow:
+        0 0 28px rgba(212, 163, 70, 0.25),
+        inset 0 0 35px rgba(210, 160, 65, 0.07);
+}
+
+
+/* TOP LINE */
+
+.footer-top-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.footer-top-line span {
+    width: 110px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c99b48
+    );
+}
+
+.footer-top-line span:last-child {
+    transform: rotate(180deg);
+}
+
+.footer-top-line i {
+    color: #e8bd6b;
+    font-size: 27px;
+    font-style: normal;
+    text-shadow: 0 0 15px #c99b48;
+}
+
+
+/* MAIN GRID */
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1.1fr 1.1fr;
+    gap: 35px;
+    padding-bottom: 55px;
+}
+
+
+/* BRAND */
+
+.footer-brand {
+    text-align: center;
+    padding: 0 15px;
+}
+
+.brand-crown {
+    font-size: 47px;
+    color: #e6bd72;
+    text-shadow: 0 0 22px rgba(224, 177, 88, 0.55);
+    margin-bottom: 8px;
+}
+
+.footer-brand h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 2.5vw, 38px);
+    letter-spacing: 2px;
+    color: #e9d2a3;
+    margin: 0;
+}
+
+.footer-brand h2 span {
+    color: #b9893b;
+}
+
+.brand-subtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #d3ad68;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+}
+
+.brand-subtitle span {
+    width: 25px;
+    height: 1px;
+    background: #bd914a;
+}
+
+.footer-brand > p {
+    color: #aaa08e;
+    font-size: 13px;
+    line-height: 2;
+    margin: 28px 0;
+}
+
+.brand-seal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    width: 135px;
+    margin: auto;
+    padding: 12px;
+    border: 1px solid rgba(202, 157, 78, 0.3);
+    border-radius: 50%;
+    aspect-ratio: 1;
+    justify-content: center;
+    color: #bd9a5b;
+}
+
+.brand-seal span {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.brand-seal strong {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+
+/* COLUMNS */
+
+.footer-links,
+.footer-contact,
+.footer-social {
+    padding: 5px 0 0 25px;
+    border-left: 1px solid rgba(204, 158, 75, 0.22);
+}
+
+.footer-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.heading-icon {
+    color: #d9ac5f;
+    font-size: 24px;
+}
+
+.footer-heading h3 {
+    font-family: Georgia, serif;
+    color: #e4c58c;
+    font-size: 19px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.footer-heading-line {
+    width: 75px;
+    height: 2px;
+    margin: 17px 0 25px;
+    background: linear-gradient(90deg, #e6b85d, transparent);
+}
+
+
+/* LINKS */
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 17px;
+}
+
+.footer-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #aaa69c;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.35s ease;
+}
+
+.footer-links a span {
+    color: #bd914a;
+    opacity: 0;
+    transform: translateX(-7px);
+    transition: 0.35s ease;
+}
+
+.footer-links a:hover {
+    color: #e9c77e;
+    padding-left: 7px;
+}
+
+.footer-links a:hover span {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* CONTACT */
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 23px;
+}
+
+.contact-item > span {
+    color: #d9ad61;
+    font-size: 23px;
+}
+
+.contact-item small {
+    color: #9e865c;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.contact-item p {
+    color: #c3b9a7;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+
+/* SOCIAL */
+
+.footer-social > p {
+    color: #999184;
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0 0 25px;
+}
+
+.social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social-icons a {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(221, 176, 91, 0.55);
+    border-radius: 50%;
+    color: #d9b46f;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.social-icons a:hover {
+    background: #c99a4b;
+    color: #080706;
+    box-shadow: 0 0 20px rgba(218, 168, 76, 0.55);
+    transform: translateY(-6px);
+}
+
+.social-caption {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #b18b4e;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+.social-caption span {
+    width: 22px;
+    height: 1px;
+    background: #c49a51;
+}
+
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    min-height: 85px;
+    border-top: 1px solid rgba(211, 167, 83, 0.4);
+}
+
+.footer-bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bottom-crown {
+    color: #d8ad64;
+    font-size: 25px;
+}
+
+.footer-bottom-left p,
+.copyright {
+    color: #a99a7f;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+}
+
+.copyright {
+    text-align: center;
+}
+
+
+/* BACK TO TOP */
+
+.back-to-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border: 1px solid #bd914a;
+    border-radius: 30px;
+    background: transparent;
+    color: #e0bd7b;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.back-to-top span {
+    font-size: 19px;
+    transition: 0.4s ease;
+}
+
+.back-to-top:hover {
+    background: #c69a50;
+    color: #080706;
+    box-shadow: 0 0 22px rgba(211, 163, 76, 0.4);
+}
+
+.back-to-top:hover span {
+    transform: translateY(-4px);
+}
+
+
+/* FINAL TEXT */
+
+.footer-final-text {
+    text-align: center;
+    color: #76613e;
+    font-size: 9px;
+    letter-spacing: 5px;
+    margin-top: 32px;
+}
+
+.footer-final-text span {
+    color: #d1a453;
+}
+
+
+/* REVEAL ANIMATION */
+
+.footer-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.footer-reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 50px;
+    }
+
+    .footer-links,
+    .footer-contact,
+    .footer-social {
+        border-left: none;
+        border-top: 1px solid rgba(204, 158, 75, 0.22);
+        padding: 25px 10px 0;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .royal-footer {
+        padding: 70px 4% 25px;
+        margin-top: 65px;
+    }
+
+    .footer-frame {
+        padding: 30px 20px 0;
+        border-radius: 20px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-bottom: 35px;
+    }
+
+    .footer-brand {
+        padding-bottom: 30px;
+    }
+
+    .footer-links,
+    .footer-contact,
+    .footer-social {
+        padding: 25px 5px 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        padding: 25px 0;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer-bottom-left {
+        justify-content: center;
+    }
+
+    .copyright {
+        line-height: 1.8;
+    }
+
+    .footer-final-text {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+}
+
+/* =====================================
+   ROYAL TIME - ROTATING GOLDEN BORDER
+===================================== */
+
+.footer-frame {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 1px solid rgba(207, 164, 82, 0.35);
+}
+
+/* Rotating Golden Light */
+
+.footer-frame::before {
+    content: "";
+
+    position: absolute;
+    inset: -150%;
+
+    background: conic-gradient(
+        from 0deg,
+        transparent 0deg,
+        transparent 270deg,
+        #8d6325 300deg,
+        #e8bd63 320deg,
+        #fff4c9 330deg,
+        #e8bd63 340deg,
+        transparent 360deg
+    );
+
+    animation: royalLightRotate 6s linear infinite;
+
+    z-index: -2;
+}
+
+/* Inner Black Frame */
+
+.footer-frame::after {
+    content: "";
+
+    position: absolute;
+    inset: 2px;
+
+    border-radius: 26px;
+
+    background: linear-gradient(
+        145deg,
+        #18130b,
+        #050505 55%,
+        #171007
+    );
+
+    z-index: -1;
+}
+
+/* Rotation */
+
+@keyframes royalLightRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+
+
+
+
+/* ======================================
+   ROYAL TIME - LUXURY WELCOME EXPERIENCE
+====================================== */
+
+.royal-welcome {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #39250f 0%,
+            #1c1209 35%,
+            #090704 75%,
+            #050403 100%
+        );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    z-index: 9999999;
+
+    isolation: isolate;
+}
+
+/* CENTER LIGHT */
+
+.welcome-light {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+
+    background: radial-gradient(
+        circle,
+        rgba(255, 193, 85, 0.24) 0%,
+        rgba(196, 137, 48, 0.12) 30%,
+        rgba(151, 96, 25, 0.04) 55%,
+        transparent 72%
+    );
+
+    filter: blur(25px);
+
+    animation: welcomeLight 4s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes welcomeLight {
+    from {
+        transform: scale(0.65);
+        opacity: 0.45;
+    }
+
+    to {
+        transform: scale(1.5);
+        opacity: 1;
+    }
+}
+
+/* GOLDEN ORBIT */
+
+.welcome-orbit {
+    position: absolute;
+    width: min(75vw, 550px);
+    aspect-ratio: 1;
+
+    border: 1px solid rgba(211, 165, 81, 0.16);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 50px rgba(218, 168, 75, 0.08),
+        inset 0 0 50px rgba(218, 168, 75, 0.05);
+
+    animation: orbitPulse 5s ease-in-out infinite;
+}
+
+.welcome-orbit::before,
+.welcome-orbit::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(211, 165, 81, 0.12);
+    border-radius: 50%;
+    inset: 35px;
+}
+
+.welcome-orbit::after {
+    inset: 75px;
+}
+
+@keyframes orbitPulse {
+    0%, 100% {
+        transform: scale(0.88);
+        opacity: 0.35;
+    }
+
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+}
+
+/* MAIN CONTENT */
+
+.welcome-content {
+    position: relative;
+    z-index: 5;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    padding: 25px;
+    
+    animation: welcomeReveal 1.8s ease both;
+}
+
+@keyframes welcomeReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* LOGO */
+
+.welcome-logo {
+    width: 95px;
+    margin-bottom: 22px;
+
+    filter: drop-shadow(0 0 18px rgba(230, 183, 95, 0.65));
+
+    animation: logoGlow 3s ease-in-out infinite alternate;
+}
+
+.welcome-logo svg {
+    width: 100%;
+}
+
+@keyframes logoGlow {
+    from {
+        filter: drop-shadow(0 0 8px rgba(230, 183, 95, 0.25));
+    }
+
+    to {
+        filter: drop-shadow(0 0 25px rgba(230, 183, 95, 0.8));
+    }
+}
+
+/* SMALL LABEL */
+
+.welcome-label {
+    color: #c49b58;
+    font-size: 11px;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+}
+
+/* BRAND TITLE */
+
+.welcome-title {
+    position: relative;
+
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 8vw, 90px);
+    font-weight: 400;
+    letter-spacing: 5px;
+
+    color: #e9c47d;
+
+    background: linear-gradient(
+        110deg,
+        #80551f,
+        #f9e4a9,
+        #b98336,
+        #fff1c6,
+        #9c6c2c
+    );
+
+    background-size: 300% 100%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(0 0 20px rgba(216, 169, 86, 0.3));
+
+    animation: titleShine 5s linear infinite;
+}
+
+@keyframes titleShine {
+    from {
+        background-position: 100% center;
+    }
+
+    to {
+        background-position: -200% center;
+    }
+}
+
+/* DIVIDER */
+
+.welcome-divider {
+    width: 260px;
+    height: 1px;
+    margin: 22px 0;
+
+    background: rgba(211, 165, 81, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-divider span {
+    position: absolute;
+    width: 45%;
+    height: 100%;
+    left: -45%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #fff0b7,
+        #d49c43,
+        transparent
+    );
+
+    box-shadow: 0 0 15px #e8b95e;
+
+    animation: dividerShine 3s ease-in-out infinite;
+}
+
+@keyframes dividerShine {
+    to {
+        left: 110%;
+    }
+}
+
+/* DESCRIPTION */
+
+.welcome-text {
+    color: #ad9160;
+    font-size: 10px;
+    letter-spacing: 6px;
+    margin-bottom: 40px;
+}
+
+/* ENTER BUTTON */
+
+.welcome-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    min-width: 255px;
+    padding: 17px 25px;
+
+    border: 1px solid #bd914d;
+    background: linear-gradient(
+        110deg,
+        #9b692c,
+        #e4bd71,
+        #9b692c
+    );
+
+    background-size: 200% 100%;
+
+    color: #160f07;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 20px rgba(205, 155, 69, 0.15),
+        inset 0 0 10px rgba(255,255,255,0.15);
+
+    transition: 0.4s ease;
+}
+
+.welcome-button:hover {
+    background-position: 100% center;
+    box-shadow:
+        0 0 35px rgba(230, 178, 85, 0.55),
+        0 0 70px rgba(230, 178, 85, 0.2);
+
+    transform: translateY(-4px);
+}
+
+.welcome-arrow {
+    font-size: 20px;
+    transition: 0.4s;
+}
+
+.welcome-button:hover .welcome-arrow {
+    transform: translateX(6px);
+}
+
+/* BOTTOM TEXT */
+
+.welcome-bottom {
+    position: absolute;
+    bottom: 35px;
+
+    color: rgba(207, 172, 111, 0.55);
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: center;
+    width: 90%;
+}
+
+/* EXIT ANIMATION */
+
+.royal-welcome.leaving {
+    animation: welcomeExit 1.3s cubic-bezier(.7,0,.2,1) forwards;
+    pointer-events: none;
+}
+
+@keyframes welcomeExit {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+        filter: brightness(1);
+    }
+
+    40% {
+        opacity: 1;
+        filter: brightness(1.8);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.08);
+        filter: brightness(2);
+        visibility: hidden;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .welcome-logo {
+        width: 75px;
+    }
+
+    .welcome-title {
+        font-size: 43px;
+        letter-spacing: 1px;
+    }
+
+    .welcome-orbit {
+        width: 95vw;
+    }
+
+    .welcome-text {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .welcome-bottom {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+    .welcome-button {
+        min-width: 235px;
+    }
+}
