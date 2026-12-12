@@ -1918,15 +1918,16 @@ function updateCountdown() {
 }
 
 
-// تشغيل العداد فور تحميل الصفحة
-updateCountdown();
-
 
 // تحديث كل ثانية
 const countdownInterval = setInterval(
     updateCountdown,
     1000
 );
+
+// تشغيل العداد فور تحميل الصفحة
+updateCountdown();
+
 
 
 
